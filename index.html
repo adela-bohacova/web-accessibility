@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Checklist přístupnosti</title>
+    <meta name="description" content="Praktický checklist přístupnosti webu. Odškrtnuté body se ukládají v prohlížeči.">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#checklist">Přeskočit na checklist</a>
+
+    <header class="header">
+      <div class="container">
+        <p class="eyebrow">WCAG v praxi</p>
+        <h1>Checklist přístupnosti</h1>
+        <p class="lead">Body, které stojí za kontrolu u každého webu. Odškrtnutý stav zůstane uložený v tomto prohlížeči.</p>
+      </div>
+    </header>
+
+    <main class="container" id="checklist">
+      <section class="summary" aria-labelledby="summary-heading">
+        <div class="summary__text">
+          <h2 id="summary-heading">Průběh</h2>
+          <p class="summary__count" id="progress-text">Splněno 0 z 0</p>
+        </div>
+        <div
+          class="progress" id="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0 z 0" aria-labelledby="summary-heading">
+          <div class="progress__bar" id="progress-bar"></div>
+        </div>
+        <button type="button" class="button" id="reset">Vymazat postup</button>
+      </section>
+
+      <div id="groups"></div>
+    </main>
+
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
