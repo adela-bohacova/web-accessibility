@@ -1,0 +1,47 @@
+
+.container {
+    @include container;
+  }
+  
+  .skip-link {
+    position: absolute;
+    left: $space-md;
+    top: $space-md;
+    z-index: 2;
+    padding: $space-xs $space-sm;
+    background: $color-ink;
+    color: $color-surface;
+    border-radius: 6px;
+    transform: translateY(-150%);
+  
+    &:focus {
+      @include focus-ring;
+      transform: none;
+    }
+  }
+  
+  .header {
+    padding: $space-xl 0 $space-lg;
+    border-bottom: 1px solid $color-line;
+    background: $color-surface;
+  }
+  
+  .eyebrow {
+    margin-bottom: $space-xs;
+    color: $color-accent;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  
+  .lead {
+    max-width: 38rem;
+    margin-top: $space-sm;
+    color: $color-muted;
+  }
+  
+  main {
+    padding: $space-lg 0 $space-xl;
+  }
+  

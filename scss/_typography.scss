@@ -1,0 +1,61 @@
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+h1 {
+    margin: 0 0 2.5rem 0;
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+}
+
+h2 {
+    margin: 0 0 1.5rem 0;
+    font-size: 1.35rem;
+    line-height: 1.3;
+}
+
+p {
+  margin: 0 0 1rem 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: underline;
+  &:hover {
+    text-decoration: none;
+  }
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+button {
+  justify-self: start;
+  min-height: 44px;
+  padding: 0.55rem 1rem;
+  border: 2px solid $color-ink;
+  border-radius: 8px;
+  background: transparent;
+  color: $color-ink;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+
+  &:hover {
+      background: $color-ink;
+      color: $color-surface;
+  }
+
+  &:focus-visible {
+      @include focus-ring;
+  }
+}
